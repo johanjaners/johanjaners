@@ -13,13 +13,13 @@ Azure OpenAI
 
 ### 🎯 Featured Projects
 
-**Note2QuizAI** • [**Live**](https://main.d2tidw0fafhzdw.amplifyapp.com/) • [**Repo**](https://github.com/johanjaners/Note2QuizAI)      
-AI‑powered quiz generator using ASP.NET Core, React, Azure OpenAI, and Azure Vision.  
-Deployed on AWS (Amplify, Elastic Beanstalk, CloudFront)  
-
 **Event Driven Payment Service** • [**Repo**](https://github.com/johanjaners/event-driven-payment-service)  
 Event driven payment and invoice microservice built with asynchronous event processing, invoice lifecycle management, and persistent state handling.  
 Kafka • Microservices • PostgreSQL • Clean Architecture  
+
+**Note2QuizAI** • [**Live**](https://main.d2tidw0fafhzdw.amplifyapp.com/) • [**Repo**](https://github.com/johanjaners/Note2QuizAI)      
+AI‑powered quiz generator using ASP.NET Core, React, Azure OpenAI, and Azure Vision.  
+Deployed on AWS (Amplify, Elastic Beanstalk, CloudFront)  
 
 **PulseCare (Backend)** • [**Live**](https://pulsecare.online/) • [**Repo**](https://github.com/johanjaners/PulseCare-backend)      
 Healthcare platform (team of 11).  
