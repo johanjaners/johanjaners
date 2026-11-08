@@ -5,7 +5,7 @@
 
 ### 🛠 Tech Stack
 C# / .NET • ASP.NET Core • Entity Framework • Kafka  
-Azure • Docker • GitHub Actions  
+Azure • Bicep • Docker • GitHub Actions  
 React • TypeScript • JWT Auth  
 Azure OpenAI
 
@@ -17,9 +17,8 @@ Azure OpenAI
 Event driven payment and invoice microservice built with asynchronous event processing, invoice lifecycle management, and persistent state handling.  
 Kafka • Microservices • PostgreSQL • Clean Architecture  
 
-**Note2QuizAI** • [**Live**](https://main.d2tidw0fafhzdw.amplifyapp.com/) • [**Repo**](https://github.com/johanjaners/Note2QuizAI)      
-AI‑powered quiz generator using ASP.NET Core, React, Azure OpenAI, and Azure Vision.  
-Deployed on AWS (Amplify, Elastic Beanstalk, CloudFront)  
+**Note2QuizAI** • [**Live**](https://white-flower-05e98d103.5.azurestaticapps.net/) • [**Repo**](https://github.com/johanjaners/note2quiz-ai)      
+AI-powered quiz generator with a containerized ASP.NET Core API on Azure Container Apps, React, Azure OpenAI/Vision, and Bicep IaC.
 
 **PulseCare (Backend)** • [**Live**](https://pulsecare.online/) • [**Repo**](https://github.com/johanjaners/PulseCare-backend)      
 Healthcare platform (team of 11).  
