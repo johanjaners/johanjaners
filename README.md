@@ -13,20 +13,22 @@ Azure OpenAI
 
 ### 🎯 Featured Projects
 
-**Event Driven Payment Service** • [**Repo**](https://github.com/johanjaners/event-driven-payment-service)  
-Event driven payment and invoice microservice built with asynchronous event processing, invoice lifecycle management, and persistent state handling.  
-Kafka • Microservices • PostgreSQL • Clean Architecture  
 
 **Note2QuizAI** • [**Live**](https://white-flower-05e98d103.5.azurestaticapps.net/) • [**Repo**](https://github.com/johanjaners/note2quiz-ai)      
 AI-powered quiz generator with a containerized ASP.NET Core API on Azure Container Apps, React, Azure OpenAI/Vision, and Bicep IaC.
+
+**Recipe Search API** • [**Live**](https://recipe-search-api-a8cwexa9fag3fyg2.westeurope-01.azurewebsites.net/swagger) • [**Repo**](https://github.com/johanjaners/recipe-search-api)  
+Multilingual recipe search API with deterministic ranking, Azure OpenAI query interpretation, and Azure cloud deployment.   
+Clean architecture • Azure App Service • Blob Storage
+
+**Event Driven Payment Service** • [**Repo**](https://github.com/johanjaners/event-driven-payment-service)  
+Event driven payment and invoice microservice built with asynchronous event processing, invoice lifecycle management, and persistent state handling.  
+Kafka • Microservices • PostgreSQL • Clean Architecture  
 
 **PulseCare (Backend)** • [**Live**](https://pulsecare.online/) • [**Repo**](https://github.com/johanjaners/PulseCare-backend)      
 Healthcare platform (team of 11).  
 Owned the appointments domain: API design, CRUD, JWT auth.  
 
-**Recipe Search API** • [**Live**](https://recipe-search-api-a8cwexa9fag3fyg2.westeurope-01.azurewebsites.net/swagger) • [**Repo**](https://github.com/johanjaners/recipe-search-api)    
-Multilingual recipe search API with deterministic ranking, Azure OpenAI query interpretation, and Azure cloud deployment.   
-Clean architecture • Azure App Service • Blob Storage
 
 **Kanban Board** • [**Live**](https://brave-cliff-0698b8403.3.azurestaticapps.net/) • [**Repo**](https://github.com/johanjaners/kanban-board)        
 Full‑stack Kanban app with ASP.NET Web API, React + TypeScript, PostgreSQL.  
