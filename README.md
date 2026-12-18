@@ -18,7 +18,7 @@ Azure OpenAI
 AI-powered quiz generator with a containerized ASP.NET Core API on Azure Container Apps, React, Azure OpenAI/Vision, and Bicep IaC.
 
 **Recipe Search API** • [**Live**](https://recipe-search-api-a8cwexa9fag3fyg2.westeurope-01.azurewebsites.net/swagger) • [**Repo**](https://github.com/johanjaners/recipe-search-api)  
-Multilingual AI-powered recipe search with Azure OpenAI query interpretation, deterministic ranking and bounded AI usage.
+Multilingual AI-powered recipe search with Azure OpenAI query interpretation, deterministic ranking and bounded AI usage.  
 ASP.NET Core • PostgreSQL • EF Core • Azure App Service  
 
 
